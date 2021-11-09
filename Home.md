@@ -1,4 +1,4 @@
-# **!! TCLI is in a pre-release stage and might change drastically without warning !!**
+# **!! TCLI currently a pre-release and might change drastically !!**
 
 Thunderstore CLI (`tcli`) is a command line tool for building and uploading game mod packages to the [Thunderstore](https://thunderstore.io/) mod database.
 
