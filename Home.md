@@ -107,6 +107,8 @@ Copyright (C) 2021 Thunderstore
 
 To build and publish a package run `tcli publish` in a [initiated](#Initiation) package directory (`thunderstore.toml` bust be present and configured). To publish a package, you must authenticate with an [API token](#Authentication).
 
+**Make sure `namespace` has been set in `thunderstore.toml` to match the team you're uploading to!!**
+
 Currently publishing a package requires at least a single community where to publish the package to be specified. You can access a full list of communities and their identifiers from the API at [https://thunderstore.io/api/experimental/community/](https://thunderstore.io/api/experimental/community/).
 
 Example community configuration in `thunderstore.toml`:
