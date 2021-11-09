@@ -1,5 +1,9 @@
 Thunderstore CLI (`tcli`) is a command line tool for building and uploading game mod packages to the [Thunderstore](https://thunderstore.io/) mod database.
 
+## Installation
+
+`tcli` doesn't currently support installation. Instead, pre-built single-file executables are distributed for each release on [Releases page](https://github.com/thunderstore-io/thunderstore-cli/releases) under the `Assets` section.
+
 ## Authentication
 
 A Thunderstore API token is required to publish packages with `tcli`. To acquire an API token:
@@ -16,10 +20,6 @@ An API token is required only for the `publish` command. There's two ways to con
 2. Pass it as a parameter to the command: `tcli publish --token tss_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
 
 If both methods are used, the command parameter takes precedence.
-
-## Installation
-
-`tcli` doesn't currently support installation. Instead, pre-built single-file executables are distributed for each release on [Releases page](https://github.com/thunderstore-io/thunderstore-cli/releases) under the `Assets` section.
 
 ## Commands
 
