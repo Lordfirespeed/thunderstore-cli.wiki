@@ -43,8 +43,22 @@ For full list or parameters run `tcli build --help`
 
 ## Publishing
 
-To build and publish a package run `tcli publish` in a [initiated](#Initiation) package directory (`thunderstore.toml` bust be present and configured). To publish a package, you must authenticate with [API token](#Authentication).
+To build and publish a package run `tcli publish` in a [initiated](#Initiation) package directory (`thunderstore.toml` bust be present and configured). To publish a package, you must authenticate with an [API token](#Authentication).
 
-A previously built package can be published with `--file` parameter.
+Currently publishing a package requires at least a single community where to publish the package to be specified. You can access a full list of communities and their identifiers from the API at [https://thunderstore.io/api/experimental/community/](https://thunderstore.io/api/experimental/community/).
 
-For full list or parameters run `tcli publish --help`
+Example community configuration in `thunderstore.toml`:
+```toml
+[publish]
+repository = "https://thunderstore.io"
+communities = ["riskofrain2"]
+categories = []
+```
+
+It is **not** required to use a community specific subdomain as the `repository` setting when publishing; you can use the main domain (`https://thunderstore.io/`) for _all_ communities. It _is_ possible to change the repository to an entirely different instance such as the Thunderstore development environment: `https://thunderstore.dev/`. Categories however are only applied for the community residing in the domain the `repository` option points to.
+
+A list of categories that should be included when publishing can also be configured, however it is not required and an empty list of categories **will not** remove any existing categories on the package. The values should be the slug of each category (as opposed to name), and you can find all categories for each community via the API. As an example, Risk of Rain 2 categories can be found from [https://thunderstore.io/api/experimental/community/riskofrain2/category/](https://thunderstore.io/api/experimental/community/riskofrain2/category/). Refer to the [API Docs](https://thunderstore.io/api/docs/) for more details.
+
+A previously built package can be published with the `--file` parameter.
+
+For full list of parameters run `tcli publish --help`
