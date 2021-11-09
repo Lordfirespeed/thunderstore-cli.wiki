@@ -21,6 +21,26 @@ If both methods are used, the command parameter takes precedence.
 
 `tcli` doesn't currently support installation. Instead, pre-built single-file executables are distributed for each release on [Releases page](https://github.com/thunderstore-io/thunderstore-cli/releases) under the `Assets` section.
 
+## Commands
+
+You can view the full list of commands by running `tcli help`:
+
+```
+$ tcli --help
+tcli 0.1.0
+Copyright (C) 2021 Thunderstore
+
+  init       Initialize a new project configuration
+
+  build      Build a package
+
+  publish    Publish a package. By default will also build a new package.
+
+  help       Display more information on a specific command.
+
+  version    Display version information.
+```
+
 ## Initiation
 
 To initiate a package, run `tcli init` in the project root. This creates three files in the current directory:
@@ -31,7 +51,27 @@ To initiate a package, run `tcli init` in the project root. This creates three f
 * `thunderstore.toml` which is a configuration file for your package
   * This contains placeholder values which should be updated manually
 
-For full list or parameters run `tcli init --help`
+For full list or parameters run `tcli init --help`:
+
+```
+$ tcli init --help
+tcli 0.1.0
+Copyright (C) 2021 Thunderstore
+
+  --overwrite            (Default: false) If present, overwrite current configuration
+
+  --config-path          (Default: ./thunderstore.toml) Path for the project configuration file
+
+  --package-name         Name for the package
+
+  --package-namespace    Namespace for the package
+
+  --package-version      Version number for the package
+
+  --help                 Display this help screen.
+
+  --version              Display version information.
+```
 
 ## Building
 
@@ -39,7 +79,25 @@ To build a package run `tcli build` in a [initiated](#Initiation) package direct
 
 Currently the build command only supports creation of zip files from files already existing on the filesystem based on the mappings provided in `thunderstore.toml`. In other words, any actual build actions (e.g. building the c# project for your mod) bust be performed separately.
 
-For full list or parameters run `tcli build --help`
+For full list or parameters run `tcli build --help`:
+
+```
+$ tcli build --help
+tcli 0.1.0
+Copyright (C) 2021 Thunderstore
+
+  --config-path          (Default: ./thunderstore.toml) Path for the project configuration file
+
+  --package-name         Name for the package
+
+  --package-namespace    Namespace for the package
+
+  --package-version      Version number for the package
+
+  --help                 Display this help screen.
+
+  --version              Display version information.
+```
 
 ## Publishing
 
@@ -61,4 +119,28 @@ A list of categories that should be included when publishing can also be configu
 
 A previously built package can be published with the `--file` parameter.
 
-For full list of parameters run `tcli publish --help`
+For full list of parameters run `tcli publish --help`:
+
+```
+$ tcli publish --help
+tcli 0.1.0
+Copyright (C) 2021 Thunderstore
+
+  --file                 If provided, use defined package instead of building.
+
+  --token                Authentication token to use for publishing.
+
+  --repository           URL of the repository where to publish.
+
+  --config-path          (Default: ./thunderstore.toml) Path for the project configuration file
+
+  --package-name         Name for the package
+
+  --package-namespace    Namespace for the package
+
+  --package-version      Version number for the package
+
+  --help                 Display this help screen.
+
+  --version              Display version information.
+```
