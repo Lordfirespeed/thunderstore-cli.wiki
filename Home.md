@@ -150,3 +150,9 @@ Copyright (C) 2021 Thunderstore
 
   --version              Display version information.
 ```
+
+## GitHub Actions
+
+As of now, there is no official GitHub action provided, but a community contribution can be found here: https://github.com/GreenTF/upload-thunderstore-package
+
+**Community contributions aren't governed nor actively reviewed by the Thunderstore dev team and as such make sure to thoroughly review them before use**
