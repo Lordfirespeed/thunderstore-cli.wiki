@@ -81,7 +81,7 @@ Copyright (C) 2021 Thunderstore
 
 To build a package run `tcli build` in a [initiated](#Initiation) package directory. By default, all the values are read from `thunderstore.toml`, but some values can be overwritten with parameters.
 
-Currently the build command only supports creation of zip files from files already existing on the filesystem based on the mappings provided in `thunderstore.toml`. In other words, any actual build actions (e.g. building the c# project for your mod) bust be performed separately.
+Currently the build command only supports creation of zip files from files already existing on the filesystem based on the mappings provided in `thunderstore.toml`. In other words, any actual build actions (e.g. building the c# project for your mod) must be performed separately.
 
 For full list or parameters run `tcli build --help`:
 
@@ -105,7 +105,7 @@ Copyright (C) 2021 Thunderstore
 
 ## Publishing
 
-To build and publish a package run `tcli publish` in a [initiated](#Initiation) package directory (`thunderstore.toml` bust be present and configured). To publish a package, you must authenticate with an [API token](#Authentication).
+To build and publish a package run `tcli publish` in a [initiated](#Initiation) package directory (`thunderstore.toml` must be present and configured). To publish a package, you must authenticate with an [API token](#Authentication).
 
 **Make sure `namespace` has been set in `thunderstore.toml` to match the team you're uploading to!!**
 
