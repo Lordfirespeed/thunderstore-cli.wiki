@@ -1,4 +1,4 @@
-This page is a dedicated to documenting an example workflow for setting up and using a Valheim server using TCLI's mod management. It is *kind of* a step by step guide, but I am assuming a few things, like that you know how to get files to and from your server in some way. This will have most of it's focused placed on the specifics of running the server via TCLI specifically. With that disclaimer of sorts out of the way, lets get started.
+This page is a dedicated to documenting an example workflow for setting up and using a Valheim server using TCLI's mod management. It is *kind of* a step by step guide, but I am assuming a few things, like that you know how to get files to and from your server in some way. This will have most of its focus placed on the specifics of running the server via TCLI specifically. With that disclaimer of sorts out of the way, let's get started.
 
 There are two main prerequisites to use TCLI on your server, those being:
  - A way to get the server files, for Valheim I'm going to be using [steamcmd](https://developer.valvesoftware.com/wiki/SteamCMD).
