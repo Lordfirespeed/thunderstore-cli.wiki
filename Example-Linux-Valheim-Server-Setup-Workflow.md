@@ -1,8 +1,8 @@
 This page is a dedicated to documenting an example workflow for setting up and using a Valheim server using TCLI's mod management. It is *kind of* a set by step guide, but I am assuming a few thinks, like that you know how to get files to and from your server in some way. This will have most of it's focused placed on the specifics of running the server via TCLI specifically. With that disclaimer of sorts out of the way, lets get started.
 
 There are two main prerequisites to use TCLI on your server, those being:
- - A way to get the server files, for Valheim I'm going to be using (steamcmd)[https://developer.valvesoftware.com/wiki/SteamCMD].
- - The TCLI files (both `tcli` and `tcli-bepinex-installer`).
+ - A way to get the server files, for Valheim I'm going to be using [steamcmd](https://developer.valvesoftware.com/wiki/SteamCMD).
+ - The TCLI files (both `tcli` and `tcli-bepinex-installer`) which can be found in the [releases](https://github.com/thunderstore-io/thunderstore-cli/releases).
 
 With both of those on your server somewhere, just move into the main directory you want to hold your mods in.
 
