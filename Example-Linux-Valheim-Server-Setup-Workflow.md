@@ -2,7 +2,9 @@ This page is a dedicated to documenting an example workflow for setting up and u
 
 There are two main prerequisites to use TCLI on your server, those being:
  - A way to get the server files, for Valheim I'm going to be using [steamcmd](https://developer.valvesoftware.com/wiki/SteamCMD).
+    - For install instructions, see https://developer.valvesoftware.com/wiki/SteamCMD#Downloading_SteamCMD
  - The TCLI files (both `tcli` and `tcli-bepinex-installer`) which can be found in the [releases](https://github.com/thunderstore-io/thunderstore-cli/releases).
+    - **Note:** The dotnet distribution does not yet include mod management capabilities. You **must** download a release archive & extract it manually to a location which is in your path, e.g. the directory you run the commands in, or `/usr/local/bin`
 
 With both of those on your server somewhere, just move into the main directory you want to hold your mods in.
 
