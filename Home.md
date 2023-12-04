@@ -113,8 +113,10 @@ Currently publishing a package requires at least a single community where to pub
 
 Example community configuration in `thunderstore.toml`:
 ```toml
-[publish]
+[general]
 repository = "https://thunderstore.io"
+
+[publish]
 communities = ["riskofrain2"]
 categories = [ "mods" ]
 
