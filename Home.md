@@ -118,28 +118,14 @@ repository = "https://thunderstore.io"
 
 [publish]
 communities = ["riskofrain2"]
-categories = [ "mods" ]
 
-[publish.community_categories]
+[publish.categories]
 riskofrain2 = [ "artifacts", "skills" ]
 ```
 
 It is **not** required to use a community specific subdomain as the `repository` setting when publishing; you can use the main domain (`https://thunderstore.io/`) for _all_ communities. It _is_ possible to change the repository to an entirely different instance such as the Thunderstore development environment: `https://thunderstore.dev/`. Categories however are only applied for the community residing in the domain the `repository` option points to.
 
-A list of categories that should be included when publishing can also be configured, however it is not required and an empty list of categories **will not** remove any existing categories on the package. The value should the slug of each global category (as opposed to name), and the global categories include the following:
-```json
-[
-  {"name": "Misc", "slug": "misc"},
-  {"name": "Libraries", "slug": "libraries"},
-  {"name": "Tools", "slug": "tools"},
-  {"name": "Audio", "slug": "audio"},
-  {"name": "Weapons", "slug": "weapons"},
-  {"name": "Modpacks", "slug": "modpacks"},
-  {"name": "Mods", "slug": "mods"}
-]
-```
-
-A list of community categories for each community can also be configured. Similar to above, the values should be the slug of each community category (as opposed to name), and you can find all categories for each community via the API. As an example, Risk of Rain 2 categories can be found from [https://thunderstore.io/api/experimental/community/riskofrain2/category/](https://thunderstore.io/api/experimental/community/riskofrain2/category/). Refer to the [API Docs](https://thunderstore.io/api/docs/) for more details.
+A list of categories for each community can also be configured. Similar to above, the values should be the slug of each community category (as opposed to name), and you can find all categories for each community via the API. As an example, Risk of Rain 2 categories can be found from [https://thunderstore.io/api/experimental/community/riskofrain2/category/](https://thunderstore.io/api/experimental/community/riskofrain2/category/). Refer to the [API Docs](https://thunderstore.io/api/docs/) for more details.
 
 A previously built package can be published with the `--file` parameter.
 
